@@ -127,4 +127,4 @@ Este projeto cumpre bem o objetivo de praticar lógica, classes, funções, list
 
 ## Autor
 
-Projeto desenvolvido por Gabriel como primeiro projeto prático de CRUD em Python.
+Projeto desenvolvido por Bield_04 como primeiro projeto prático de CRUD em Python.
