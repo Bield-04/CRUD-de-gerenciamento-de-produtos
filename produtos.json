@@ -1,0 +1,16 @@
+[
+  {
+    "nome": "Xbox Series X",
+    "preco": 3000.0,
+    "quantidade": 30,
+    "categoria": "Entreterimento",
+    "data_cadastro": "26/11/2026"
+  },
+  {
+    "nome": "Playstation 5",
+    "preco": 3500.5,
+    "quantidade": 50,
+    "categoria": "Entreterimento",
+    "data_cadastro": "26/11/2026"
+  }
+]
